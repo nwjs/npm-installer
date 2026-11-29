@@ -1,6 +1,6 @@
 {
   "name": "nw",
-  "version": "0.120.0",
+  "version": "0.121.0",
   "description": "An installer for NW.js",
   "repository": {
     "type": "git",
@@ -31,7 +31,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "@nwutils/getter": "^0.3.1",
+    "@nwutils/getter": "^0.3.2",
     "@nwutils/runner": "^0.2.7",
     "commander": "^15.1.0",
     "semver": "^7.8.6"
@@ -49,9 +49,9 @@
     "application"
   ],
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.1.0",
-    "selenium-webdriver": "^4.52.0",
-    "vitest": "^5.1.0"
+    "@vitest/coverage-v8": "^5.1.2",
+    "selenium-webdriver": "^4.54.0",
+    "vitest": "^5.1.2"
   },
   "devEngines": {
     "packageManager": {
